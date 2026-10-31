@@ -18,10 +18,15 @@
 
     const select = (button, moveFocus = false) => {
       if (!buttons.includes(button)) return;
+      const previousIndex = buttons.indexOf(active);
+      const nextIndex = buttons.indexOf(button);
       active = button;
       const key = button.dataset.teamPerson;
       showcase.dataset.teamActive = key;
+      showcase.dataset.teamDirection = nextIndex < previousIndex ? 'previous' : 'next';
       showcase.style.setProperty('--team-columns', buttons.map(item => item === button ? '1.55fr' : '.85fr').join(' '));
+      showcase.style.setProperty('--team-marker-left', `${nextIndex * .85 / 4.1 * 100}%`);
+      showcase.style.setProperty('--team-marker-width', `${1.55 / 4.1 * 100}%`);
       buttons.forEach(item => {
         const selected = item === button;
         item.classList.toggle('is-active', selected);
