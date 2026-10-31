@@ -1,0 +1,45 @@
+/* Bounded funnel update: new public team, clearer text, existing intake behavior. */
+body.f3-body.mds26-funnel{--f3-ink:#fafaf7;--f3-navy:#eef3f7;--f3-blue:#0875ed;--f3-cyan:#0863c7;--f3-text:#152337;--f3-muted:#566374;--f3-line:#d9e1e6;background:#fafaf7!important;color:#152337!important}
+body.f3-body.mds26-funnel{min-width:0!important}
+body.mds26-funnel main .f3-button{font-size:15px!important;min-height:54px!important;padding:16px 24px!important}
+body.mds26-funnel main .f3-text-link{font-size:14px!important;min-height:44px!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel .f3{background:#fafaf7!important;color:#152337!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel :is(.f3-section,.f3-diagnosis,.f3-system,.f3-demo,.f3-capabilities,.f3-process,.f3-team,.f3-engagement,.f3-faq,.f3-review,.f3-approval,.f3-final){background:#fafaf7!important;color:#152337!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel :is(.f3-diagnosis,.f3-process,.f3-engagement,.f3-approval){background:#eef3f7!important}
+body.mds26-funnel :is([data-f3-reveal],[data-f3-enter]){opacity:1!important;visibility:visible!important;transform:none!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel :is(.f3-section-head h2,.f3-team h2,.f3-pricing-grid h3,.f3-capability-grid h3,.f3-process-grid h3,.f3-review-copy h2,.f3-final h2,.f3-leak-grid h3,.f3-demo-copy h2,.f3-approval-copy h2){color:#152337!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel :is(.f3-section-head>p,.f3-demo-copy>p,.f3-review-copy>p,.f3-final p,.f3-route p,.f3-capability-grid p,.f3-process-grid p,.f3-team p,.f3-pricing-grid p,.f3-pricing-grid li,.f3-faq details p,.f3-pricing-note){color:#566374!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel :is(.f3-eyebrow,.f3-text-link,.f3-capability-grid span,.f3-route article>b,.f3-route small,.f3-process-grid article>span,.f3-final .f3-wrap>span){color:#0863c7!important}
+body.mds26-funnel .f3-process-grid article>small{display:none}
+body.mds26-funnel .f3-process-grid article>span{display:block;margin-bottom:14px;font-size:12px;letter-spacing:.06em}
+body.mds-aurora.mds-studio-inner.mds26-funnel .f3-hero.f4-hero{background:radial-gradient(ellipse at 90% 12%,#e8f2fd,transparent 60%),#fafaf7!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel .f5-title-line--gold>span{background-image:linear-gradient(100deg,#0875ed,#0863c7)!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel .f3-hero-proof span{background:#eef3f7!important;border-color:#d9e1e6!important;color:#566374!important}
+body.mds26-funnel .m26-funnel-team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;align-items:start;margin-top:40px}
+body.mds26-funnel .m26-funnel-person{min-width:0;margin:0;background:transparent;border:0;border-radius:0;box-shadow:none}
+body.mds26-funnel .m26-funnel-person>img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:12px;background:#102238;filter:none}
+body.mds26-funnel .m26-funnel-person figcaption{padding:20px 0 17px;border-bottom:1px solid #d4dee7}
+body.mds26-funnel .m26-funnel-person figcaption strong{display:block;margin:0 0 6px;color:#152337;font-size:27px;line-height:1.2;letter-spacing:-.035em}
+body.mds26-funnel .m26-funnel-person figcaption>span{display:block;color:#0863c7;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.6}
+body.mds26-funnel .m26-funnel-person figcaption>small{display:block;color:#566374;font-size:12px;line-height:1.6;margin-top:8px}
+body.mds26-funnel .m26-funnel-person--ceo figcaption{border-bottom-color:#0875ed}
+body.mds26-funnel .m26-funnel-work-heading{max-width:760px;margin-bottom:30px}
+body.mds26-funnel .m26-funnel-work-heading h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.035em;line-height:1.12;margin:16px 0;color:#152337}
+body.mds26-funnel .m26-funnel-work-heading>p{max-width:600px;font-size:16px;line-height:1.8;color:#566374}
+body.mds26-funnel .m26-funnel-work-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.mds26-funnel .m26-funnel-work-grid article{padding:30px;border:1px solid #d9e1e6;border-radius:12px;background:#fff}
+body.mds26-funnel .m26-funnel-work-grid article>span{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0863c7}
+body.mds26-funnel .m26-funnel-work-grid h3{font-size:26px;letter-spacing:-.03em;line-height:1.2;margin:15px 0;color:#152337}
+body.mds26-funnel .m26-funnel-work-grid p{font-size:15px;line-height:1.8;color:#566374;margin:0}
+body.mds26-funnel .m26-funnel-work-grid a{display:inline-block;margin-top:24px;padding-bottom:5px;border-bottom:1px solid #a4c5e6;color:#0863c7;font-size:13px;font-weight:700;text-decoration:none}
+body.mds26-funnel .m26-funnel-work-grid a:hover{border-bottom-color:#0863c7}
+body.mds26-funnel .m26-funnel-work-grid a:focus-visible{outline:2px solid #0875ed;outline-offset:5px}
+body.mds-aurora.mds-studio-inner.mds26-funnel :is(.f4-flow-card,.f3-route,.f3-capability-grid article,.f3-leak-grid,.f3-process-grid article,.f3-pricing-grid,.f3-faq details,.f3-human-note,.f3-form-card,.f3-approval-card){border-color:#d9e1e6!important;box-shadow:0 12px 40px #15233708!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel :is(.f3-outcome-band,.f4-proof-band,.f3-footer){background:#edf3f9!important;border-color:#d9e1e6!important}
+body.mds-aurora.mds-studio-inner.mds26-funnel .f3-pricing-grid .is-featured>a{background:#0875ed!important;color:#fff!important}
+body.mds26-funnel :is(section[id],main[id]){scroll-margin-top:110px}
+@media(max-width:900px){body.mds26-funnel .m26-funnel-team-grid{gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}body.mds26-funnel .m26-funnel-person figcaption>small{font-size:11px}}
+@media(max-width:620px){body.mds26-funnel .m26-funnel-team-grid{gap:25px 14px;margin-top:30px}body.mds26-funnel .m26-funnel-person>img{border-radius:8px}body.mds26-funnel .m26-funnel-person figcaption{padding:15px 0}body.mds26-funnel .m26-funnel-person figcaption strong{font-size:23px}body.mds26-funnel .m26-funnel-work-grid{grid-template-columns:1fr;gap:18px}body.mds26-funnel .m26-funnel-work-grid article{padding:25px}body.mds26-funnel .m26-funnel-work-heading>p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){body.mds26-funnel *,body.mds26-funnel *::before,body.mds26-funnel *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Keep the review message available immediately; movement belongs to visual layers. */
+.f5-title-line>span{transform:none!important;opacity:1!important;animation:none!important}
